@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="pricing-section">
+        <div class="heading">
+            <span class="tag">SIMPLE PRICING</span>
+            <h1>Choose Your Perfect Plan</h1>
+            <p>Flexible plans designed to help you grow.</p>
+        </div>
+
+        <div class="billing">
+            <span>Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="slider"></span>
+            </label>
+            <span>Yearly <small>Save 20%</small></span>
+        </div>
+
+        <div class="pricing-container">
+
+            <div class="card">
+                <h3>Basic</h3>
+                <p>Perfect for getting started.</p>
+                <h2><span class="price" data-monthly="499" data-yearly="4790">₹499</span><small>/month</small></h2>
+                <button class="plan-btn">Get Started</button>
+                <ul>
+                    <li>✓ 1 User Account</li>
+                    <li>✓ Basic Features</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ 5 GB Storage</li>
+                </ul>
+            </div>
+
+            <div class="card popular">
+                <span class="popular-tag">MOST POPULAR</span>
+                <h3>Pro</h3>
+                <p>For growing businesses.</p>
+                <h2><span class="price" data-monthly="999" data-yearly="9590">₹999</span><small>/month</small></h2>
+                <button class="plan-btn">Get Started</button>
+                <ul>
+                    <li>✓ 5 User Accounts</li>
+                    <li>✓ All Basic Features</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ 50 GB Storage</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <p>For maximum growth.</p>
+                <h2><span class="price" data-monthly="1999" data-yearly="19190">₹1999</span><small>/month</small></h2>
+                <button class="plan-btn">Get Started</button>
+                <ul>
+                    <li>✓ Unlimited Users</li>
+                    <li>✓ All Pro Features</li>
+                    <li>✓ 24/7 Support</li>
+                    <li>✓ Unlimited Storage</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
